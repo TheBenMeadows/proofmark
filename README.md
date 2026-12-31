@@ -1,3 +1,5 @@
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/TheBenMeadows/proofmark/badge)](https://scorecard.dev/viewer/?uri=github.com/TheBenMeadows/proofmark)
+
 # proofmark
 
 proofmark is a property-based testing library for Gno. A test states a property that code must keep, proofmark generates inputs, and when an input breaks the property it reduces that input to the smallest one that still fails. It can also test a stateful realm against a model by running random sequences of calls.
